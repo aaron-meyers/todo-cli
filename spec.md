@@ -8,7 +8,7 @@
 
 | Prerequisite | Details |
 |---|---|
-| **Node.js** | v18 or later |
+| **Node.js** | v20 or later |
 
 ## Authentication
 

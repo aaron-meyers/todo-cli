@@ -18,7 +18,7 @@ A command-line tool that exports [Microsoft To-Do](https://to-do.microsoft.com/)
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) v18 or later
+- [Node.js](https://nodejs.org/) v20 or later
 
 ## Installation
 

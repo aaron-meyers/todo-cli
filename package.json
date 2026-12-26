@@ -20,8 +20,11 @@
     "export"
   ],
   "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
-    "@azure/msal-node": "^5.4.0",
+    "@azure/msal-node": "^7.2.5",
     "@microsoft/microsoft-graph-client": "^3.0.7",
     "commander": "^13.1.0",
     "turndown": "^7.2.4"
